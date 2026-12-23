@@ -14,7 +14,7 @@ An English learning app for web, Android and iOS, built around a CEFR learning p
 - Pronunciation check in the browser: sounds are scored on the device, the recording is not uploaded (web only, about 200 MB model download on first use)
 - IPA chart and flashcard decks with spaced repetition
 - IELTS, TOEFL and IPA practice tests
-- AI coach chat (needs your own OpenRouter API key); several other practice tools still show simulated scores
+- AI coach chat (needs your own OpenRouter API key); other practice tools report counts and timing, without grades
 - Guest mode with bundled content
 
 ## Built with
